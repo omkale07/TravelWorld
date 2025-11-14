@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #222;
+    background-color: #f8f8f8;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #1e1e2f;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo span {
+    color: #00bfff;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(to bottom, #87cefa, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    color: black;
+}
+
+.hero-content span{
+    color: #00bfff;
+}
+
+.hero-content p {
+    margin: 15px 0 25px;
+    font-size: 1.2rem;
+    color: black;
+}
+
+.btn {
+    background-color: #00bfff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #0099cc;
+}
+
+#destinations {
+    text-align: center;
+    padding: 60px 80px;
+    background-color: white;
+}
+
+#destinations h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #1e1e2f;
+}
+
+.destinations-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+} 
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s; 
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+.card-info h3 {
+    color: #1e1e2f;
+    margin-bottom: 8px;
+}
+
+.card-info p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+#about {
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 60px 100px;
+}
+
+#about h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #1e1e2f;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+    color: #444;
+}
+
+footer {
+    background-color: #1e1e2f;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer a {
+    color: #00bfff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* ======================
+   Tablets / Medium Screens
+====================== */
+@media screen and (max-width: 1024px) {
+    nav {
+        padding: 20px 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    #destinations {
+        padding: 50px 40px;
+    }
+
+    .destinations-container {
+        gap: 20px;
+    }
+
+    .card {
+        width: 250px;
+    }
+
+    #about {
+        padding: 50px 40px;
+    }
+}
+
+/* ======================
+   Small Screens / Mobile
+====================== */
+ @media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column; 
+    align-items: center;   
+  }
+
+  .nav-links {
+    flex-direction: row; 
+    flex-wrap: wrap;       
+    margin-top: 10px;       
+    gap: 15px;              
+  }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    #destinations {
+        padding: 40px 20px;
+    }
+
+    .destinations-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    #about {
+        padding: 40px 20px;
+    }
+}
+
+/* ======================
+   Extra Small / Phones
+====================== */
+@media screen and (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+   nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 0.9rem; /* smaller text for tiny screens */
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    .card-info h3 {
+        font-size: 1rem;
+    }
+
+    .card-info p {
+        font-size: 0.85rem;
+    }
+
+    #destinations {
+        padding: 30px 15px;
+    }
+
+    #about {
+        padding: 30px 15px;
+    }
+
+    footer {
+        padding: 20px 10px;
+        font-size: 0.9rem;
+    }
+}
